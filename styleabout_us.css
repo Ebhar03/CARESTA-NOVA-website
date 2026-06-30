@@ -1,0 +1,76 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            background-color: #050508;
+            color: white;
+            font-family: 'Zain', sans-serif;
+            line-height: 1.6;
+        }
+
+        /* الهيدر */
+        header {
+            padding: 30px 60px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid rgba(0, 212, 255, 0.1);
+        }
+        .brand { font-family: 'Cinzel', serif; letter-spacing: 3px; color: #fff; text-decoration: none; }
+        .back-link { color: #00d4ff; text-decoration: none; font-size: 0.9rem; transition: 0.3s; }
+        .back-link:hover { text-shadow: 0 0 10px #00d4ff; }
+
+        /* حاوية المحتوى */
+        .container {
+            max-width: 1000px;
+            margin: 60px auto;
+            padding: 0 20px;
+        }
+
+        /* قسم التعريف (Who We Are) */
+        .about-header { text-align: center; margin-bottom: 80px; }
+        .about-header h1 { font-family: 'Cinzel', serif; font-size: 3rem; color: #00d4ff; margin-bottom: 20px; }
+        .about-text { font-size: 1.3rem; color: #ccc; max-width: 800px; margin: 0 auto; }
+
+        /* قسم الفريق (الأبطال) */
+        .team-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            margin-bottom: 100px;
+        }
+        .member-card {
+            background: rgba(255, 255, 255, 0.02);
+            padding: 40px;
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            text-align: center;
+            transition: 0.4s;
+        }
+        .member-card:hover { border-color: #00d4ff; transform: translateY(-10px); }
+        .member-card h2 { font-family: 'Cinzel', serif; margin: 15px 0; font-size: 1.8rem; }
+        .ebhar-name { color: #00d4ff; }
+        .ghufran-name { color: #bc13fe; }
+        .member-role { opacity: 0.6; text-transform: uppercase; letter-spacing: 2px; font-size: 0.9rem; margin-bottom: 15px; }
+
+        /* قسم طرق التواصل */
+        .contact-section {
+            background: linear-gradient(145deg, #080810, #050508);
+            padding: 60px;
+            border-radius: 30px;
+            border: 1px dashed rgba(0, 212, 255, 0.3);
+            text-align: center;
+        }
+        .contact-section h2 { font-family: 'Cinzel', serif; margin-bottom: 30px; font-size: 2rem; }
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 50px;
+            flex-wrap: wrap;
+        }
+        .contact-item { margin-bottom: 20px; }
+        .contact-item h4 { color: #00d4ff; font-family: 'Cinzel', serif; margin-bottom: 5px; }
+        .contact-item p { font-size: 1.1rem; opacity: 0.8; }
+
+        @media (max-width: 768px) {
+            .team-grid { grid-template-columns: 1fr; }
+            header { padding: 20px; }
+        }

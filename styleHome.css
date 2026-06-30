@@ -1,0 +1,287 @@
+* { margin: 0; padding: 0; box-sizing: border-box; scroll-behavior: smooth; }
+
+
+body {
+    background-color: #050508;
+    color: white;
+    font-family: 'Zain', sans-serif;
+    overflow-x: hidden;
+}
+
+
+/* --- 1. الصفحة الرئيسية --- */
+.CARESTANOVA {
+    height: 100vh;
+    background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.5)), url('home page11.gif');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 60px;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.8), transparent);
+    position: fixed;
+    width: 100%;
+    z-index: 1000;
+}
+
+.brand-name {
+    font-family: 'Cinzel', serif;
+    font-size: 1rem;
+    letter-spacing: 3px;
+    color: #fff;
+}
+
+.nav-links { display: flex; gap: 30px; }
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 2px;
+    opacity: 0.7;
+    transition: 0.3s;
+}
+
+.nav-links a:hover { opacity: 1; text-shadow: 0 0 10px #00d4ff; }
+
+.CARESTANOVA-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.main-title {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(2.5rem, 8vw, 5.5rem);
+    letter-spacing: 18px;
+    margin-bottom: 5px;
+    text-shadow: 0 0 30px rgba(0, 212, 255, 0.5);
+}
+
+.sub-text {
+    font-family: 'Cinzel', serif;
+    font-size: 1.1rem;
+    letter-spacing: 4px;
+    margin-bottom: 30px;
+    position: relative;
+    padding: 0 40px;
+}
+
+.sub-text::before, .sub-text::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    width: 80px;
+    height: 1px;
+    background: #00d4ff;
+}
+
+.sub-text::before { right: -90px; }
+.sub-text::after { left: -90px; }
+
+.explore-btn {
+    padding: 15px 45px;
+    background: rgba(0, 212, 255, 0.1);
+    border: 1.5px solid #00d4ff;
+    color: #00d4ff;
+    font-family: 'Cinzel', serif;
+    cursor: pointer;
+    transition: 0.4s;
+    text-decoration: none;
+}
+
+.explore-btn:hover { background: #00d4ff; color: black; box-shadow: 0 0 30px #00d4ff; }
+
+
+/* --- 2. صفحة الأبطال --- */
+.characters-section {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: radial-gradient(circle at center,#050508 70% #0a1128 0%);
+    padding: 100px 20px;
+}
+
+.section-title {
+     font-family: 'Cinzel', serif;
+     font-size: 2.5rem;
+     letter-spacing: 8px;
+     margin-bottom: 60px;
+     color: #fff;
+     text-shadow: 0 0 15px #00d5ffa8;
+    }
+    
+    .circles-wrapper {
+        display: flex;
+        justify-content: center;
+        gap: 80px;
+        flex-wrap: wrap;
+    }
+    
+    /* حاوية لكل بطل لترتيب العناصر عمودياً */
+    .hero-card-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        text-decoration: none;
+        transition: 0.4s;
+    }
+    
+    .char-circle {
+        width: 240px;
+        height: 240px;
+        border-radius: 50%;
+        border: 3px solid;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: all 0.5s ease;
+        background: rgba(255, 255, 255, 0.02);
+        margin-bottom: 20px; /* مسافة للأسماء بالأسفل */
+    }
+    
+    .circle-ebhar { border-color: #373737b0; }
+    .circle-ghufran { border-color: #373737b0; }
+
+    .hero-card-container:hover .char-circle {
+        transform: translateY(-10px);
+        box-shadow: 0 0 50px currentColor;
+        background: rgba(255, 255, 255, 0.05);
+    }
+
+    .char-circle img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 50%;
+        filter: grayscale(40%);
+        transition: 0.3s;
+    }
+        
+    .hero-card-container:hover img { filter: grayscale(0%); transform: scale(1.05); }
+
+     /* تنسيق الأسماء تحت الدائرة */
+     
+    .char-name {
+        font-family: 'Cinzel', serif;
+        font-size: 1.8rem;
+        font-weight: bold;
+        letter-spacing: 3px;
+        margin-top: 10px;
+    }
+        
+    /* تلوين الأسماء حسب تخصص كل بطل */
+    .ebhar-text { color: #00d4ff; text-shadow: 0 0 10px rgba(0, 212, 255, 0.3); }
+    .ghufran-text { color: #00d4ff; text-shadow: 0 0 10px rgba(0, 212, 255, 0.3); }
+
+    .char-role {
+        font-size: 0.9rem;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        opacity: 0.8;
+        color: #fff;
+        margin-top: 5px;
+    }
+
+    .click-hint {
+        margin-top: 50px;
+        font-size: 0.9rem;
+        letter-spacing: 3px;
+        opacity: 0.4;
+        text-transform: uppercase;
+    }
+    
+    
+    /* --- 3. الأقسام--- */
+    .page-section {
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 80px 40px;
+        background-color: #050508;
+    }
+    
+    .cards-wrapper {
+        display: flex;
+        flex-direction: column;
+        gap: 40px;
+        width: 90%;
+        max-width: 1200px;
+    }
+    
+    .big-card {
+        display: flex;
+        width: 100%;
+        height: 350px; 
+        background: rgba(255, 255, 255, 0.03);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        border-radius: 15px;
+        overflow: hidden;
+        transition: 0.4s;
+        backdrop-filter: blur(10px);
+    }
+    .big-card:hover {
+        border-color: #00d4ff;
+        transform: scale(1.02);
+        background: rgba(255, 255, 255, 0.06);
+    }
+    
+    .card-image {
+        width: 50%;
+        position: relative;
+        overflow: hidden;
+    }
+    
+    /* تنسيق الفيديو ليملأ مساحة الـ 50% بالكامل */
+    .card-video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* لضمان عدم وجود فراغات سوداء حول الفيديو */
+    display: block;
+}
+.card-info {
+    width: 50%;
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.card-info h3 {
+    font-family: 'Cinzel', serif;
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    color: #00e5ff;
+    letter-spacing: 3px;
+}
+
+.card-info p {
+    font-size: 1.1rem;
+    color: #ddd;
+    line-height: 1.7;
+}
+
+
+        /* تنسيق الهواتف */
+        @media (max-width: 900px) {
+            .big-card { flex-direction: column; height: auto; }
+            .card-image, .card-info { width: 100%; height: 250px; }
+            .card-info { padding: 30px; }
+            header { padding: 20px; }
+            .footer-nav { gap: 20px; }
+        }
